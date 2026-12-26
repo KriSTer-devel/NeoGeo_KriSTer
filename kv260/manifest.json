@@ -1,0 +1,23 @@
+{
+  "core_id": "neogeo",
+  "krister_repo": "https://github.com/KriSTer-devel/NeoGeo_KriSTer",
+  "name": "SNK Neo Geo AES/MVS",
+  "category": "Console",
+  "upstream_repo": "https://github.com/MiSTer-devel/NeoGeo_MiSTer.git",
+  "upstream_commit": "ffaab14cd6cc8683bcf88b710cb7d52934f0ec68",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_neogeo_kv260.tcl",
+  "rtl_file_count": 18,
+  "pll": {
+    "vco_mhz": 1450.0,
+    "err_pct": 0.0096,
+    "mult_f": 29.0,
+    "divclk_divide": 1,
+    "clk0_divide_f": 15.0,
+    "clk1_divide": 30,
+    "clk2_divide": 15
+  },
+  "verification_status": "BUILT \u2014 VIDEO TIMING LOCKED (AWAITING .neo CART TEST)",
+  "hdmi_status": "320x224 @ 59.60 Hz, AXI_ERR=0 (BIOS loaded, awaiting .neo cart ROM)"
+}
